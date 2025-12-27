@@ -1,0 +1,12 @@
+{
+  "vendorRules": [
+    {
+      "vendor": "Supplier GmbH",
+      "pattern": "Leistungsdatum",
+      "field": "serviceDate",
+      "confidence": 0.6
+    }
+  ],
+  "correctionRules": [],
+  "seenInvoices": []
+}
